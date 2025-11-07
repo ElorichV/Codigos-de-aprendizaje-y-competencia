@@ -1,0 +1,33 @@
+# Archivos compilados
+*.exe
+*.o
+*.obj
+*.out
+
+# Carpetas de compilación
+bin/
+obj/
+Debug/
+Release/
+
+# Archivos de Code::Blocks
+*.depend
+*.layout
+*.cbp.save
+*.save
+*.save-failed
+
+# Archivos temporales
+*.tmp
+*.temp
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de VS Code (opcional)
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
