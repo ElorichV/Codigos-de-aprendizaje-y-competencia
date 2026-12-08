@@ -1,0 +1,22 @@
+name: C++17 Compilation CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  compile-cpp:
+    name: Compile all OMI & DSA C++17 solutions
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify g++ version
+        run: g++ --version
+
+      - name: Compile all C++17 programs
+        run: bash scripts/verify-compile.sh
